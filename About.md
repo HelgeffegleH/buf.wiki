@@ -63,7 +63,7 @@ n := buf_short_write(hay, ned, wrt, haylen, nedlen, wrtlen, count:=-1, offset:=0
 
 __Note:__ After a write, the search continues `wrtlen` steps forward from the match, not from the write.
 
-__Exmaple__ using offset, 
+__Example__ using offset, 
 
 ```autohotkey
 buf_short_write(hay:="abc", ned:="b", wrt:="d", 3, 1, 1,, offset:=-1)
