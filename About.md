@@ -12,7 +12,7 @@ Functions are available for buffer types `char*` (byte) and `short*` (2 bytes).
 
 ### Finding
 
-Finds the first occurance of a needle in a haystack.
+Finds the first occurance of `ned` in `hay`.
 
 ```autohotkey
 p := buf_byte_find(hay, ned, haylen, nedlen)
@@ -28,7 +28,7 @@ p := buf_short_find(hay, ned, haylen, nedlen)
 
 ### Counting
 
-Counts the number of occurances of ned in hay.
+Counts the number of occurances of `ned` in `hay`.
 
 ```autohotkey
 n := buf_byte_count(hay, ned, haylen, nedlen, overlap:=false)
@@ -37,14 +37,14 @@ n := buf_short_count(hay, ned, haylen, nedlen, overlap:=false)
 
 * `hay`, buffer to search in.
 * `ned`, buffer to find in `hay`.
-* `haylen`, length of the buffer `hay`
-* `nedlen`, length of the buffer `ned`
+* `haylen`, length of the buffer `hay`.
+* `nedlen`, length of the buffer `ned`.
 * `overlap`, specify `false` to not count overlapping occurances,  specify `true` to count overlaps. Eg, `aaa` has two occurances of `aa` if `overlap` is `true`. Default is `false`.
 * `n`, the number of occurances of `ned` in `hay`. Returns `0` if not found.
 
 ### Writing
 
-Finds position p of ned in hay, and writes wrt into hay at p+offset.
+Finds position `p` of `ned` in `hay`, and writes `wrt` into hay at `p+offset`.
 
 ```autohotkey
 n := buf_byte_write(hay, ned, wrt, haylen, nedlen, wrtlen, count:=-1, offset:=0)
@@ -54,9 +54,9 @@ n := buf_short_write(hay, ned, wrt, haylen, nedlen, wrtlen, count:=-1, offset:=0
 * `hay`, buffer to search in.
 * `ned`, buffer to find in `hay`.
 * `wrt`, buffer to write in `hay` at `ned`'s position + offset.
-* `haylen`, length of the buffer `hay`
-* `nedlen`, length of the buffer `ned`
-* `wrtlen`, length of the buffer `wrt`
+* `haylen`, length of the buffer `hay`.
+* `nedlen`, length of the buffer `ned`.
+* `wrtlen`, length of the buffer `wrt`.
 * `count`, maximum number of writes to do, specify `-1` to write at all matches, default.
 * `offset`, specify a offset from where `ned` is found to where `wrt` is written. 
 * `n`, return, the number of writes made.
